@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YLD — First-Ever Non-Carbonated Savory Recovery Bone Broth</title>
+  <meta name="description" content="Flagship DTC storefront for YLD Recovery Bone Broth: 20g protein, 3g L-Leucine, Chicory Inulin, 90–100 calories, zero added sugar.">
+  <link rel="icon" type="image/svg+xml" href="assets/yld-icon-white.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="nav" role="banner">
+    <a href="index.html" class="nav-brand" aria-label="YLD Home">
+      <img src="assets/yld-wordmark-light.png" alt="YLD Recovery Bone Broth">
+      <span class="nav-tag">Recovery Bone Broth</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html" class="nav-link active">Storefront</a>
+      <a href="walkthrough.html" class="nav-link ">Executive Walkthrough</a>
+      <a href="strategy.html" class="nav-link ">90-Day Strategy</a>
+      <a href="creative.html" class="nav-link ">Creative Studio</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" data-open-cart aria-label="Open Cart">
+        <span>Box</span>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="nav-mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="index.html" class="nav-link active">Storefront</a>
+    <a href="walkthrough.html" class="nav-link ">Executive Walkthrough</a>
+    <a href="strategy.html" class="nav-link ">90-Day Strategy</a>
+    <a href="creative.html" class="nav-link ">Creative Studio</a>
+  </div>
+
+
+  <section class="hero">
+    <video class="hero-video-bg" autoplay muted loop playsinline poster="assets/yld-hero-poster.jpg">
+      <source src="assets/yld-hero-loop.mp4" type="video/mp4">
+    </video>
+    <div class="hero-scrim"></div>
+    <div class="wrap hero-content">
+      <div>
+        <img src="assets/yld-logo-light.png" alt="YLD Recovery Bone Broth" class="hero-lockup">
+        <span class="eyebrow eyebrow-ochre">Category Creator · Ready-to-Drink</span>
+        <h1>The First <span class="accent">Non-Carbonated, Savory</span> Recovery Drink.</h1>
+        <p class="hero-lead">The era of the sweet, bloated protein shake is over. Slow-simmered real bone broth fortified with 3g L-Leucine and Chicory Inulin — built to crack ice-cold post-workout or sip warm to break a fast.</p>
+        <div class="hero-ctas">
+          <a href="#shop" class="btn btn-primary">Build Your Variety Pack →</a>
+          <a href="walkthrough.html" class="btn btn-outline">Open Executive Walkthrough</a>
+        </div>
+      </div>
+
+      <div class="hero-specs-card">
+        <span class="eyebrow">Verified Per 12 oz Can</span>
+        <div class="hero-specs-grid">
+          <div class="spec-pill">
+            <div class="spec-num">20g</div>
+            <div class="spec-lbl">Complete Protein</div>
+          </div>
+          <div class="spec-pill">
+            <div class="spec-num">3g</div>
+            <div class="spec-lbl">L-Leucine (mTOR)</div>
+          </div>
+          <div class="spec-pill">
+            <div class="spec-num">90–100</div>
+            <div class="spec-lbl">Calories · 0g Added Sugar</div>
+          </div>
+          <div class="spec-pill">
+            <div class="spec-num">3g</div>
+            <div class="spec-lbl">Chicory Inulin Fiber</div>
+          </div>
+        </div>
+        <div class="hero-rd-badge">
+          <img src="assets/tonyc-headshot.png" alt="Tony Castillo, MS, RD, LDN">
+          <div>
+            <strong>Tony Castillo, MS, RD, LDN</strong>
+            <span>Former MLB Dietitian Approved · ★ 4.9/5 (27+ Reviews)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-row left">
+      <span class="marquee-item">Non-Carbonated <span class="marquee-dot"></span> 100% Savory <span class="marquee-dot"></span> 20g Protein <span class="marquee-dot"></span> 3g L-Leucine <span class="marquee-dot"></span> Zero Artificial Sweeteners <span class="marquee-dot"></span> No Dairy <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Non-Carbonated <span class="marquee-dot"></span> 100% Savory <span class="marquee-dot"></span> 20g Protein <span class="marquee-dot"></span> 3g L-Leucine <span class="marquee-dot"></span> Zero Artificial Sweeteners <span class="marquee-dot"></span> No Dairy <span class="marquee-dot"></span></span>
+    </div>
+    <div class="marquee-row right">
+      <span class="marquee-item">Drink Ice-Cold Post-HYROX <span class="marquee-dot"></span> Break Your 16:8 Fast <span class="marquee-dot"></span> Glycine Functional Nightcap <span class="marquee-dot"></span> Keto &amp; Paleo Friendly <span class="marquee-dot"></span> Shelf-Stable BPA-Free Can <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Drink Ice-Cold Post-HYROX <span class="marquee-dot"></span> Break Your 16:8 Fast <span class="marquee-dot"></span> Glycine Functional Nightcap <span class="marquee-dot"></span> Keto &amp; Paleo Friendly <span class="marquee-dot"></span> Shelf-Stable BPA-Free Can <span class="marquee-dot"></span></span>
+    </div>
+  </div>
+
+  <section class="flavor-scroll-zone" id="flavorStageZone">
+    <div class="flavor-sticky">
+      <div class="wrap">
+        <div class="flavor-stage-grid">
+          <div class="flavor-visual-box">
+            <img id="stageCanImg" class="flavor-can-img" src="assets/beef-can.png" alt="YLD Beef Bone Broth Can">
+          </div>
+          <div>
+            <div class="flavor-step-pills" role="tablist" aria-label="Select Flavor">
+              <button class="flavor-pill active" role="tab">01 Beef</button>
+              <button class="flavor-pill" role="tab">02 Chicken</button>
+              <button class="flavor-pill" role="tab">03 Tomato Basil</button>
+            </div>
+            <div class="eyebrow eyebrow-ochre" id="stageBadge">01 / BEEF RECOVERY BONE BROTH</div>
+            <h2 class="flavor-title" id="stageTitle">Beef Bone Broth</h2>
+            <p class="mono" id="stageCal" style="font-size:0.78rem;color:var(--ochre-bright);margin:0 0 12px;">100 Cal · 12 fl oz (355mL) · 0g Added Sugar</p>
+            <p class="flavor-notes" id="stageNotes">Slow-simmered with sea salt, cracked black pepper, and a bright hint of apple cider vinegar.</p>
+            <div class="macro-bars" id="stageBars"></div>
+            <div class="flavor-ritual-tags" id="stageTags"></div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <button class="btn btn-cream" id="stageAddBtn" data-stage-sku="YLD-BEEF-12PK-1">Add Beef Bone Broth 12-Pack →</button>
+              <a href="#shop" class="btn btn-outline">Compare All 4 Cases</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-bone" id="shop">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Direct-to-Consumer Flagship</span>
+          <h2>Stock Your Cold Recovery Ritual.</h2>
+        </div>
+        <div>
+          <div class="sub-toggle" role="group" aria-label="Purchase frequency">
+            <button class="sub-btn active" data-mode="sub">Subscribe &amp; Save <span class="sub-save-pill">-15%</span></button>
+            <button class="sub-btn" data-mode="once">One-Time Purchase</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/lifestyle-trio.png" alt="YLD Variety Case 12-Pack">
+            <span class="product-badge accent">Best Seller</span>
+          </div>
+          <div class="product-body">
+            <span class="product-sku">SKU: YLD-VARIETY-12PK-1</span>
+            <h3>Variety Case (12-Pack)</h3>
+            <p class="product-desc">The complete introduction to savory recovery: Beef, Chicken, and Tomato Basil Chicken in one shelf-stable 12-pack.</p>
+            <div class="product-macro-strip">
+              <span class="mini-macro">20g Protein</span>
+              <span class="mini-macro">3g Leucine</span>
+              <span class="mini-macro">90–100 Cal</span>
+            </div>
+            <div class="product-price-row">
+              <span class="price-main" data-price-base="72">$61.20</span>
+              <span class="price-per" data-per-can="72">$5.10 / can · Sub 15% Off</span>
+            </div>
+            <button class="add-btn" data-add-sku="YLD-VARIETY-12PK-1">Add Variety Case →</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/beef-can.png" alt="YLD Beef Bone Broth 12-Pack">
+            <span class="product-badge">Deep Savory</span>
+          </div>
+          <div class="product-body">
+            <span class="product-sku">SKU: YLD-BEEF-12PK-1</span>
+            <h3>Beef Bone Broth (12-Pack)</h3>
+            <p class="product-desc">Slow-simmered beef broth with sea salt, cracked black pepper, and a bright hint of apple cider vinegar.</p>
+            <div class="product-macro-strip">
+              <span class="mini-macro">100 Cal</span>
+              <span class="mini-macro">590mg Na</span>
+              <span class="mini-macro">470mg K</span>
+            </div>
+            <div class="product-price-row">
+              <span class="price-main" data-price-base="72">$61.20</span>
+              <span class="price-per" data-per-can="72">$5.10 / can · Sub 15% Off</span>
+            </div>
+            <button class="add-btn" data-add-sku="YLD-BEEF-12PK-1">Add Beef 12-Pack →</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/chicken-can.png" alt="YLD Chicken Recovery Bone Broth 12-Pack">
+            <span class="product-badge">90 Calories</span>
+          </div>
+          <div class="product-body">
+            <span class="product-sku">SKU: YLD-CHICKEN-12PK-1</span>
+            <h3>Chicken Recovery (12-Pack)</h3>
+            <p class="product-desc">Clean golden chicken bone broth with sea salt, subtle notes of fennel, and crisp apple cider vinegar.</p>
+            <div class="product-macro-strip">
+              <span class="mini-macro">90 Cal</span>
+              <span class="mini-macro">560mg Na</span>
+              <span class="mini-macro">590mg K</span>
+            </div>
+            <div class="product-price-row">
+              <span class="price-main" data-price-base="72">$61.20</span>
+              <span class="price-per" data-per-can="72">$5.10 / can · Sub 15% Off</span>
+            </div>
+            <button class="add-btn" data-add-sku="YLD-CHICKEN-12PK-1">Add Chicken 12-Pack →</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/tomato-can.png" alt="YLD Tomato Basil Chicken Bone Broth 12-Pack">
+            <span class="product-badge">Culinary Umami</span>
+          </div>
+          <div class="product-body">
+            <span class="product-sku">SKU: YLD-TOMATO-12PK-1</span>
+            <h3>Tomato Basil Chicken (12-Pack)</h3>
+            <p class="product-desc">Slow-simmered chicken base elevated with vine-ripened tomato and aromatic basil. Bright, craveable, 600mg potassium.</p>
+            <div class="product-macro-strip">
+              <span class="mini-macro">100 Cal</span>
+              <span class="mini-macro">570mg Na</span>
+              <span class="mini-macro">600mg K</span>
+            </div>
+            <div class="product-price-row">
+              <span class="price-main" data-price-base="72">$61.20</span>
+              <span class="price-per" data-per-can="72">$5.10 / can · Sub 15% Off</span>
+            </div>
+            <button class="add-btn" data-add-sku="YLD-TOMATO-12PK-1">Add Tomato Basil 12-Pack →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow eyebrow-ochre">The Category White Space</span>
+          <h2>Why Savory, Non-Carbonated Wins Every Cooler.</h2>
+        </div>
+        <p>Every beverage aisle is drowning in overly sweet sparkling cans and chalky dairy shakes. YLD owns an uncontested lane: real savory food in a zero-friction 12 oz can.</p>
+      </div>
+
+      <div class="compare-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Performance Benchmark</th>
+              <th class="yld-col">YLD Recovery Bone Broth</th>
+              <th>Whey Protein Shakes</th>
+              <th>Prebiotic / Sweet Sodas</th>
+              <th>Stovetop / Carton Broth</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>20g Protein + 3g L-Leucine (mTOR Trigger)</td>
+              <td class="yld-col"><span class="check-yes">✓ Yes — Fortified</span></td>
+              <td>✓ Yes (often heavy)</td>
+              <td class="check-no">✕ 0g Protein</td>
+              <td class="check-no">✕ Low Leucine (9–10g)</td>
+            </tr>
+            <tr>
+              <td>Non-Carbonated &amp; Zero Whey Bloat</td>
+              <td class="yld-col"><span class="check-yes">✓ Silky, Still &amp; Light</span></td>
+              <td class="check-no">✕ Dairy / Gum Bloat</td>
+              <td class="check-no">✕ Carbonated Bloat</td>
+              <td>✓ Still</td>
+            </tr>
+            <tr>
+              <td>Zero Added Sugar &amp; Zero Artificial Sweeteners</td>
+              <td class="yld-col"><span class="check-yes">✓ 100% Savory Culinary</span></td>
+              <td class="check-no">✕ Sucralose / Stevia</td>
+              <td class="check-no">✕ Sweetened</td>
+              <td>✓ Savory</td>
+            </tr>
+            <tr>
+              <td>Prebiotic Chicory Inulin + Electrolytes (Na/K/Mg)</td>
+              <td class="yld-col"><span class="check-yes">✓ 3g Fiber + 470–600mg K</span></td>
+              <td class="check-no">✕ Rarely</td>
+              <td>✓ Fiber only</td>
+              <td class="check-no">✕ No Prebiotic Fiber</td>
+            </tr>
+            <tr>
+              <td>Grab-and-Go Cold Can (No Heating / Spoilage)</td>
+              <td class="yld-col"><span class="check-yes">✓ Drink Cold or Warm</span></td>
+              <td>✓ RTD</td>
+              <td>✓ RTD</td>
+              <td class="check-no">✕ Spoils in days / Stove</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sand">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Four High-LTV Daily Rituals</span>
+          <h2>Built for How Modern Performers Actually Live.</h2>
+        </div>
+        <p>Unlike single-occasion sports drinks, YLD slots seamlessly into morning fasts, post-HYROX sessions, busy family kitchens, and 9PM recovery wind-downs.</p>
+      </div>
+
+      <div class="ritual-grid">
+        <article class="ritual-card">
+          <div class="ritual-img-wrap">
+            <img src="assets/yld-athlete-hyrox.jpg" alt="Functional fitness athlete holding chilled YLD Chicken Recovery Bone Broth can">
+          </div>
+          <div class="ritual-body">
+            <span class="eyebrow eyebrow-olive">01 / Functional Fitness &amp; HYROX</span>
+            <h3>Post-Training Muscle + Joint Repair</h3>
+            <p>Crack an ice-cold can right off the gym floor. 20g protein + 3g L-Leucine triggers muscle protein synthesis while 560–590mg sodium and 470–600mg potassium replenish sweat loss without syrupy sweetness.</p>
+          </div>
+        </article>
+
+        <article class="ritual-card">
+          <div class="ritual-img-wrap">
+            <img src="assets/yld-fasting-ritual.jpg" alt="Intermittent fasting morning desk ritual with YLD can and warm ceramic mug">
+          </div>
+          <div class="ritual-body">
+            <span class="eyebrow eyebrow-ochre">02 / Intermittent Fasters &amp; Biohackers</span>
+            <h3>The Cleanest Way to Break a Fast</h3>
+            <p>Zero blood-sugar spike, zero artificial sweeteners, and 3g Chicory Inulin prebiotic fiber to wake up your gut gently at Hour 16. Trusted by sports dietitians as the gold-standard break-fast protocol.</p>
+          </div>
+        </article>
+
+        <article class="ritual-card">
+          <div class="ritual-img-wrap">
+            <img src="assets/yld-mom-kitchen.jpg" alt="Modern kitchen fridge stocked with YLD Recovery Bone Broth cans and fresh produce">
+          </div>
+          <div class="ritual-body">
+            <span class="eyebrow">03 / Clean-Label Moms &amp; Families</span>
+            <h3>Real-Food Protein Between School &amp; Calls</h3>
+            <p>No simmering bones for 12 hours, no spoiled cartons in the back of the fridge, no washing musty shaker bottles. Just real culinary ingredients—mirepoix, sea salt, apple cider vinegar—ready in 2 seconds.</p>
+          </div>
+        </article>
+
+        <article class="ritual-card">
+          <div class="ritual-img-wrap">
+            <img src="assets/yld-savory-pour.jpg" alt="Golden savory YLD Beef Bone Broth pouring into crystal glass beside rosemary and peppercorns">
+          </div>
+          <div class="ritual-body">
+            <span class="eyebrow eyebrow-ochre">04 / 3PM Slump &amp; Glycine Nightcap</span>
+            <h3>Craveable Afternoon Swap or Warm Wind-Down</h3>
+            <p>Skip the 3PM coffee jitters or pour into a mug and gently warm before bed. Naturally rich in Glycine to help calm the nervous system with 20g of hunger-crushing protein and zero caffeine.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-olive">
+    <div class="wrap split-2">
+      <div>
+        <span class="eyebrow eyebrow-ochre">Founder &amp; Formulation</span>
+        <h2 style="font-size:clamp(1.9rem,3.4vw,2.9rem);margin:12px 0 18px;">Built by a Marathoner &amp; Dad Who Refused to Settle.</h2>
+        <p style="color:var(--cream-muted);font-size:1.02rem;margin:0 0 24px;">Scott—a marathoner, dad, Exercise Science grad with 20 years of consistent training—loved what bone broth did for joints and gut health, but hated that fresh broth spoiled in days while RTD shakes were packed with sugar and gums. He spent a full year perfecting YLD from his kitchen to commercial production.</p>
+        <div style="display:grid;gap:16px;">
+          <div class="science-card">
+            <span class="eyebrow eyebrow-ochre">Bridging the Biological Gap</span>
+            <h3>Why 3g L-Leucine Changes Everything</h3>
+            <p>Traditional bone broth is elite for collagen and joints, yet naturally low in L-Leucine—the essential amino acid required to flip the mTOR switch for muscle protein synthesis. YLD bridges that gap in every single can.</p>
+          </div>
+          <div class="science-card">
+            <span class="eyebrow eyebrow-olive">Microbiome-First Digestion</span>
+            <h3>3g Chicory Inulin Prebiotic Fiber</h3>
+            <p>Instead of causing dairy bloat, YLD feeds beneficial gut bacteria for cleaner digestion and nutrient absorption—making it recovery that actually settles your stomach.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote-box">
+        <div style="display:flex;align-items:center;gap:16px;">
+          <img src="assets/tonyc-headshot.png" alt="Tony Castillo" style="width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--ochre);">
+          <div>
+            <span class="eyebrow eyebrow-ochre">MLB Dietitian Approved</span>
+            <h3 style="font-size:1.3rem;margin-top:4px;">Tony Castillo, MS, RD, LDN</h3>
+            <span class="mono" style="font-size:0.74rem;color:var(--cream-muted);">Former MLB &amp; Collegiate Sports Dietitian</span>
+          </div>
+        </div>
+        <blockquote>“As a sports dietitian working with elite athletes, YLD is the exact protocol I trust to break a fast and fuel performance. It delivers clean, bioavailable nutrition for cellular repair. A true game-changer for athletic longevity.”</blockquote>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="walkthrough.html" class="btn btn-primary">Explore the 8-Chapter Growth Pitch →</a>
+          <a href="strategy.html" class="btn btn-outline">See 90-Day Blitz</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Cult Brand World</span>
+          <h2>From TikTok Shop Velocity to Erewhon Cold Doors.</h2>
+        </div>
+        <p>When a beverage looks this architectural on a shelf and converts this fast online, retail buyers don't need convincing—they pull you onto the shelf.</p>
+      </div>
+      <div class="showcase-grid">
+        <div class="showcase-card">
+          <img src="assets/yld-erewhon-cooler.jpg" alt="YLD Recovery Bone Broth lined up in luxury brass and travertine Erewhon cooler">
+          <div class="showcase-text">
+            <span class="eyebrow eyebrow-ochre">Omnichannel Retail Pull</span>
+            <h3>Own the Eye-Level Functional Cooler</h3>
+            <p>Color-blocked ochre, deep olive, and terracotta cans stand out instantly against a wall of pastel sparkling water at Erewhon, Sprouts, Equinox, and Life Time cafés.</p>
+          </div>
+        </div>
+        <div class="showcase-card">
+          <img src="assets/yld-ritual-kit.jpg" alt="YLD Ritual Club matte obsidian tumbler and canvas gym tote with cans">
+          <div class="showcase-text">
+            <span class="eyebrow">Subscriber Retention &amp; Gifting</span>
+            <h3>The YLD Ritual Club Kit</h3>
+            <p>VIP 3rd-order subscriber perks: matte obsidian embossed thermal broth tumbler + heavyweight organic canvas gym tote designed to turn buyers into walking billboards.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/yld-logo-light.png" alt="YLD Recovery Bone Broth" style="height:48px;margin-bottom:16px;">
+          <p style="max-width:360px;font-size:0.9rem;margin:0;">Ancient tradition for modern performance. The first-ever non-carbonated, savory ready-to-drink recovery bone broth fortified with 20g protein, 3g L-Leucine, and Chicory Inulin.</p>
+        </div>
+        <div>
+          <h4>Flagship Experience</h4>
+          <ul>
+            <li><a href="index.html">Interactive DTC Storefront</a></li>
+            <li><a href="walkthrough.html">8-Chapter Executive Walkthrough</a></li>
+            <li><a href="strategy.html">90-Day Omnichannel Growth Plan</a></li>
+            <li><a href="creative.html">Finished Creative Studio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Verified Lineup</h4>
+          <ul>
+            <li><a href="index.html#shop">Variety Case (12-Pack) — $72</a></li>
+            <li><a href="index.html#shop">Beef Bone Broth (12-Pack) — $72</a></li>
+            <li><a href="index.html#shop">Chicken Recovery (12-Pack) — $72</a></li>
+            <li><a href="index.html#shop">Tomato Basil Chicken (12-Pack) — $72</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Prepared exclusively for Scott &amp; the YLD Team · Flagship Concept Demo</span>
+        <span>All product macros verified directly from getyld.com</span>
+      </div>
+    </div>
+  </footer>
+  
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your Recovery Box">
+    <div class="cart-head">
+      <div>
+        <span class="eyebrow" style="color:#B73D25;">Your Recovery Box</span>
+        <h3 style="font-size:1.15rem;margin-top:4px;">YLD Direct</h3>
+      </div>
+      <button data-close-cart aria-label="Close Cart" style="font-size:1.5rem;color:#181713;">×</button>
+    </div>
+    <div class="cart-ship-bar">
+      <div id="shipMsg">Add $100.00 for Free Express Shipping</div>
+      <div class="ship-track"><div class="ship-fill" id="shipFill"></div></div>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-subtotal"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+      <button class="btn btn-primary" style="width:100%;" onclick="alert('Interactive DTC demo checkout preview — ready for Shopify Checkout & Recharge integration.')">Proceed to Checkout →</button>
+      <p style="font-family:var(--font-mono);font-size:0.68rem;color:#5A554A;text-align:center;margin:10px 0 0;">BPA-Free Cans · Shelf-Stable · Cancel or Pause Anytime</p>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

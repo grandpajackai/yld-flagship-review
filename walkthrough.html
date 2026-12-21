@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YLD — 8-Chapter Executive Growth Walkthrough</title>
+  <meta name="description" content="Interactive 8-chapter omnichannel CPG growth pitch prepared for Scott and the YLD Recovery Bone Broth team.">
+  <link rel="icon" type="image/svg+xml" href="assets/yld-icon-white.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="nav" role="banner">
+    <a href="index.html" class="nav-brand" aria-label="YLD Home">
+      <img src="assets/yld-wordmark-light.png" alt="YLD Recovery Bone Broth">
+      <span class="nav-tag">Recovery Bone Broth</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html" class="nav-link ">Storefront</a>
+      <a href="walkthrough.html" class="nav-link active">Executive Walkthrough</a>
+      <a href="strategy.html" class="nav-link ">90-Day Strategy</a>
+      <a href="creative.html" class="nav-link ">Creative Studio</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" data-open-cart aria-label="Open Cart">
+        <span>Box</span>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="nav-mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="index.html" class="nav-link ">Storefront</a>
+    <a href="walkthrough.html" class="nav-link active">Executive Walkthrough</a>
+    <a href="strategy.html" class="nav-link ">90-Day Strategy</a>
+    <a href="creative.html" class="nav-link ">Creative Studio</a>
+  </div>
+
+
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow eyebrow-ochre">Prepared Exclusively for Scott &amp; the YLD Team</span>
+      <h1>The Blueprint to Make YLD the <span style="color:var(--ochre-bright);">LMNT of Savory Recovery.</span></h1>
+      <p class="lead">You already solved the hardest problem in CPG: a category-creating product with real sports science (20g protein + 3g L-Leucine + Chicory Inulin) and unmistakable shelf design. Here is the 8-chapter omnichannel engine to turn YLD's white space into compounding DTC, TikTok Shop, Amazon, and retail velocity.</p>
+
+      <div class="stat-grid-4">
+        <div class="stat-card">
+          <div class="big">$7.77B</div>
+          <div class="lbl">Global Bone Broth by 2035</div>
+          <div class="src">$3.60B in 2025 · 8.0% CAGR · RTD #1 at 42% (Strategic Revenue Insights, Dec 2026)</div>
+        </div>
+        <div class="stat-card">
+          <div class="big">$315.89B</div>
+          <div class="lbl">Functional Drinks by 2033</div>
+          <div class="src">8.5% CAGR 2026–2033 (Grand View Research, Feb 2026)</div>
+        </div>
+        <div class="stat-card">
+          <div class="big">$1.2B</div>
+          <div class="lbl">TikTok Shop U.S. Health GMV</div>
+          <div class="src">May 2025 – Apr 2026 U.S. category surge (Charm.io, June 2026)</div>
+        </div>
+        <div class="stat-card">
+          <div class="big">10.2%</div>
+          <div class="lbl">Online Bone Broth CAGR</div>
+          <div class="src">Fastest-growing distribution channel (Strategic Revenue Insights, Dec 2026)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-bone">
+    <div class="wrap">
+      <div class="feedback-bar">
+        <div class="fb-counts">
+          <span style="color:var(--cream);">Live Meeting Feedback:</span>
+          <span style="color:#9BD47B;">Love It: <strong id="cntLove">0</strong></span>
+          <span style="color:var(--ochre-bright);">Tweak: <strong id="cntTweak">0</strong></span>
+          <span style="color:#FF8C73;">Question: <strong id="cntQuestion">0</strong></span>
+        </div>
+        <button class="btn btn-primary" id="exportFeedbackBtn" style="padding:10px 18px;font-size:0.72rem;">Export Feedback JSON</button>
+      </div>
+
+      <article class="chapter-card">
+        <div class="chapter-top ch-c1">
+          <div>
+            <div class="chapter-num">Chapter 01 / Market Opportunity</div>
+            <h2>The Functional Beverage White Space: Non-Carbonated &amp; Savory</h2>
+          </div>
+          <span class="mono" style="font-size:0.75rem;opacity:0.85;">Blue Ocean Thesis</span>
+        </div>
+        <div class="chapter-body chapter-grid">
+          <div>
+            <p style="margin-top:0;">Every week, five new sweet sparkling prebiotic sodas and chalky dairy protein shakes fight over the exact same saturated consumer. Meanwhile, global bone broth is scaling from <strong>$3.60B (2025) to $7.77B by 2035</strong> (8.0% CAGR, Strategic Revenue Insights) with <strong>Ready-to-Drink already commanding 42% share</strong> and Online growing fastest at <strong>10.2% CAGR</strong>.</p>
+            <ul class="chapter-bullets">
+              <li><strong>Zero Direct RTD Can Competitors:</strong> Carton broths spoil in days and require a stove; powders taste gritty; protein shakes bloat with whey and artificial sweeteners.</li>
+              <li><strong>Unfair Formulation Moat:</strong> Fortifying real bone broth with <strong>3g L-Leucine</strong> (to trigger mTOR) + <strong>3g Chicory Inulin</strong> turns an ancient wellness staple into a legitimate sports-performance SKU.</li>
+              <li><strong>Multi-Occasion Consumption:</strong> Cold post-workout recovery, 16:8 break-fast, 3PM savory desk swap, and warm Glycine nightcap = 2–3x higher daily consumption ceiling than single-use pre-workouts.</li>
+            </ul>
+          </div>
+          <div class="chapter-callout">
+            <h4>Why Investors &amp; Strategics Care</h4>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;">Category creators that re-format an existing $3B+ pantry habit into a modern grab-and-go can earn premium multiples—just as Poppi re-formatted soda and Liquid I.V. re-formatted oral rehydration.</p>
+          </div>
+        </div>
+        <div class="chapter-footer">
+          <div class="rate-group">
+            <button class="rate-btn" data-ch="ch1" data-rate="love">✓ Love It</button>
+            <button class="rate-btn" data-ch="ch1" data-rate="tweak">✎ Tweak</button>
+            <button class="rate-btn" data-ch="ch1" data-rate="question">? Question</button>
+          </div>
+          <input class="note-input" data-ch="ch1" placeholder="Add meeting notes for Chapter 1...">
+        </div>
+      </article>
+
+      <article class="chapter-card">
+        <div class="chapter-top ch-c2">
+          <div>
+            <div class="chapter-num">Chapter 02 / Owned DTC &amp; Retention</div>
+            <h2>Owned Shopify Flagship + Klaviyo LTV Compounding Engine</h2>
+          </div>
+          <span class="mono" style="font-size:0.75rem;opacity:0.85;">Post-Click Profit Engine</span>
+        </div>
+        <div class="chapter-body chapter-grid">
+          <div>
+            <p style="margin-top:0;">Paid ads buy the first case; <strong>what happens after the ad</strong> builds an eight-figure beverage business. At $72/case ($61.20 Subscribe &amp; Save 15%), locking in 21-day replenishment and multi-case bundles turns acquisition profitable fast.</p>
+            <ul class="chapter-bullets">
+              <li><strong>Conversion-First Storefront:</strong> Default to Subscribe &amp; Save 15% ($5.10/can), lead with the Variety Case (<code>YLD-VARIETY-12PK-1</code>), and display Tony Castillo's MLB Dietitian proof + macro bars above the fold.</li>
+              <li><strong>Klaviyo Behavioral Flows:</strong> 7-day "How to Drink It Cold vs. Warm" onboarding, Day-14 "7-Day Fasting &amp; Recovery Challenge", Day-18 predictive replenishment SMS/email, and 3rd-order Ritual Club tumbler unlock.</li>
+              <li><strong>Listicle &amp; Quiz Funnels:</strong> Dedicated paid-traffic landing pages ("5 Reasons Athletes Are Ditching Sweet Whey Shakes for Savory Bone Broth") that educate skeptics before the cart.</li>
+            </ul>
+          </div>
+          <div class="chapter-callout">
+            <h4>The Compounding Math</h4>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;">Moving repeat subscribers from 1.4 cases to 3.8+ cases over 6 months doubles allowable CAC—giving YLD permission to outbid every wellness brand on Meta and TikTok.</p>
+          </div>
+        </div>
+        <div class="chapter-footer">
+          <div class="rate-group">
+            <button class="rate-btn" data-ch="ch2" data-rate="love">✓ Love It</button>
+            <button class="rate-btn" data-ch="ch2" data-rate="tweak">✎ Tweak</button>
+            <button class="rate-btn" data-ch="ch2" data-rate="question">? Question</button>
+          </div>
+          <input class="note-input" data-ch="ch2" placeholder="Add meeting notes for Chapter 2...">
+        </div>
+      </article>
+
+      <article class="chapter-card">
+        <div class="chapter-top ch-c3">
+          <div>
+            <div class="chapter-num">Chapter 03 / Brand World</div>
+            <h2>Elevating YLD's Architectural Packaging Into a Cult Identity</h2>
+          </div>
+          <span class="mono" style="font-size:0.75rem;opacity:0.85;">Design Moat</span>
+        </div>
+        <div class="chapter-body chapter-grid">
+          <div>
+            <p style="margin-top:0;">YLD's existing Bauhaus geometric cans (ochre, deep olive, terracotta) and bold <strong>Unbounded</strong> wordmark are already miles ahead of generic supplement tubs. Our job is to expand that visual DNA into an unmistakable lifestyle world.</p>
+            <ul class="chapter-bullets">
+              <li><strong>Motion-First Digital Flagship:</strong> Looping savory pour video, pinned flavor macro transitions, and crisp editorial photography across gym, fasting desk, and modern kitchen rituals.</li>
+              <li><strong>Founder &amp; RD Authority:</strong> Put Scott's marathoner/Exercise Science origin story and Tony Castillo's MS, RD, LDN stamp front and center across PDPs, whitelisted ads, and inserts.</li>
+              <li><strong>Physical Brand Artifacts:</strong> Matte obsidian embossed thermal mug + organic canvas gym tote for VIP creators and 3rd-order subscribers.</li>
+            </ul>
+          </div>
+          <div class="chapter-callout">
+            <h4>Visual Benchmark</h4>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;"><strong>LMNT's unapologetic utility × Tracksmith's athletic editorial × Erewhon's clean-label luxury.</strong> Never clinical, never loud energy-drink neon.</p>
+          </div>
+        </div>
+        <div class="chapter-footer">
+          <div class="rate-group">
+            <button class="rate-btn" data-ch="ch3" data-rate="love">✓ Love It</button>
+            <button class="rate-btn" data-ch="ch3" data-rate="tweak">✎ Tweak</button>
+            <button class="rate-btn" data-ch="ch3" data-rate="question">? Question</button>
+          </div>
+          <input class="note-input" data-ch="ch3" placeholder="Add meeting notes for Chapter 3...">
+        </div>
+      </article>
+
+      <article class="chapter-card">
+        <div class="chapter-top ch-c4">
+          <div>
+            <div class="chapter-num">Chapter 04 / Creator Velocity</div>
+            <h2>Pattern-Style 4-Lane Creator Seeding + 24/7 AI Live Shopping</h2>
+          </div>
+          <span class="mono" style="font-size:0.75rem;opacity:0.85;">$1.2B TikTok Health Engine</span>
+        </div>
+        <div class="chapter-body chapter-grid">
+          <div>
+            <p style="margin-top:0;">TikTok Shop's U.S. Health category just crossed <strong>$1.2B in annual sales</strong> (Charm.io, June 2026). Winning brands don't pray for one viral mega-influencer—they run a disciplined, Pattern-style sampling machine that ships hundreds of targeted sample boxes every month.</p>
+            <ul class="chapter-bullets">
+              <li><strong>Lane 1 — Functional Fitness &amp; HYROX:</strong> Marathoners, CrossFitters, run-club captains filming raw post-session cold can cracks + 3g L-Leucine breakdowns.</li>
+              <li><strong>Lane 2 — Intermittent Fasters &amp; Biohackers:</strong> "Hour 16 Break-Fast" POVs contrasting YLD against sugary electrolyte packets and whey shakes.</li>
+              <li><strong>Lane 3 — Clean-Label Moms &amp; Fridge Restocks:</strong> High-save ASMR fridge restock clips featuring the color-blocked ochre/olive/terracotta cans.</li>
+              <li><strong>Lane 4 — Savory Foodies &amp; 24/7 AI Live Shopping:</strong> Always-on TikTok Live &amp; Whatnot streams running live taste tests, Q&amp;A on L-Leucine/Chicory Inulin, and flash Variety Case drops.</li>
+            </ul>
+          </div>
+          <div class="chapter-callout">
+            <h4>Why Sampling Wins</h4>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;">"Wait—you drink bone broth COLD out of a can?!" That exact curiosity gap is pure TikTok gold. Every reaction video doubles as organic GMV AND a whitelisted Spark Ad winner.</p>
+          </div>
+        </div>
+        <div class="chapter-footer">
+          <div class="rate-group">
+            <button class="rate-btn" data-ch="ch4" data-rate="love">✓ Love It</button>
+            <button class="rate-btn" data-ch="ch4" data-rate="tweak">✎ Tweak</button>
+            <button class="rate-btn" data-ch="ch4" data-rate="question">? Question</button>
+          </div>
+          <input class="note-input" data-ch="ch4" placeholder="Add meeting notes for Chapter 4...">
+        </div>
+      </article>
+
+      <article class="chapter-card">
+        <div class="chapter-top ch-c5">
+          <div>
+            <div class="chapter-num">Chapter 05 / Paid Acquisition</div>
+            <h2>Paid Ads Studio: Test, Don't Guess (Meta · TikTok Spark · Google)</h2>
+          </div>
+          <span class="mono" style="font-size:0.75rem;opacity:0.85;">Gil Marketing Track Record</span>
+        </div>
+        <div class="chapter-body">
+          <p style="margin-top:0;max-width:860px;">We treat paid media like a scientific studio: disciplined test budgets, rapid weekly creative sprints (stat-led statics, founder VSLs, RD authority clips, top-converting TikTok Spark Ads), ruthless cuts on losers, and aggressive horizontal scaling on winners—all tied directly to segmented Klaviyo flows and listicle landing pages.</p>
+          <div class="proof-grid">
+            <div class="proof-tile"><strong>$30M+</strong><span>Managed Ad Spend / Year</span></div>
+            <div class="proof-tile"><strong>$425M+</strong><span>Shopify Revenue Across Clients</span></div>
+            <div class="proof-tile"><strong>100+</strong><span>DTC Brands Scaled</span></div>
+            <div class="proof-tile"><strong>26.7x</strong><span>Highest Meta ROAS</span></div>
+            <div class="proof-tile"><strong>$40M+</strong><span>Tracked Email &amp; SMS Revenue</span></div>
+            <div class="proof-tile"><strong>40M+</strong><span>BFCM Emails in One Season</span></div>
+            <div class="proof-tile"><strong>121%</strong><span>YoY Shopify Growth Example</span></div>
+            <div class="proof-tile"><strong>463%</strong><span>Email Revenue Growth Example</span></div>
+          </div>
+        </div>
+        <div class="chapter-footer">
+          <div class="rate-group">
+            <button class="rate-btn" data-ch="ch5" data-rate="love">✓ Love It</button>
+            <button class="rate-btn" data-ch="ch5" data-rate="tweak">✎ Tweak</button>
+            <button class="rate-btn" data-ch="ch5" data-rate="question">? Question</button>
+          </div>
+          <input class="note-input" data-ch="ch5" placeholder="Add meeting notes for Chapter 5...">
+        </div>
+      </article>
+
+      <article class="chapter-card">
+        <div class="chapter-top ch-c6">
+          <div>
+            <div class="chapter-num">Chapter 06 / Omnichannel Dominance</div>
+            <h2>TikTok Shop · Amazon Brand Registry · Whatnot · SEO / AEO</h2>
+          </div>
+          <span class="mono" style="font-size:0.75rem;opacity:0.85;">Search &amp; Marketplace Halo</span>
+        </div>
+        <div class="chapter-body chapter-grid">
+          <div>
+            <p style="margin-top:0;">When TikTok creators spark curiosity, 35–45% of shoppers immediately open Amazon or Google to check reviews and Prime delivery. Capturing that halo across every marketplace turns awareness into compounding cash flow.</p>
+            <ul class="chapter-bullets">
+              <li><strong>Amazon Brand Registry + Creator Connections:</strong> Premium A+ comparison modules, Subscribe &amp; Save, and exact-match Sponsored Brands on "bone broth drink", "savory protein drink", and "fasting electrolytes".</li>
+              <li><strong>TikTok Shop + Whatnot + Walmart.com:</strong> Unified Variety Case bundles and flash 2-case offers synchronized with live creator streams.</li>
+              <li><strong>SEO &amp; AI Answer Engine Optimization (AEO):</strong> Structured Q&amp;A authority pages engineered to be cited directly by Google AI Overviews and ChatGPT for "best bone broth for muscle recovery" and "what breaks an intermittent fast".</li>
+            </ul>
+          </div>
+          <div class="chapter-callout">
+            <h4>The Halo Multiplier</h4>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;">Every $1 spent on TikTok Spark Ads lifts branded Amazon and Shopify search volume simultaneously—driving blended MER far healthier than single-channel DTC alone.</p>
+          </div>
+        </div>
+        <div class="chapter-footer">
+          <div class="rate-group">
+            <button class="rate-btn" data-ch="ch6" data-rate="love">✓ Love It</button>
+            <button class="rate-btn" data-ch="ch6" data-rate="tweak">✎ Tweak</button>
+            <button class="rate-btn" data-ch="ch6" data-rate="question">? Question</button>
+          </div>
+          <input class="note-input" data-ch="ch6" placeholder="Add meeting notes for Chapter 6...">
+        </div>
+      </article>
+
+      <article class="chapter-card">
+        <div class="chapter-top ch-c7">
+          <div>
+            <div class="chapter-num">Chapter 07 / Retail Pull &amp; R&amp;D Drops</div>
+            <h2>Erewhon &amp; Boutique Gym Pull + Limited Savory R&amp;D Drops</h2>
+          </div>
+          <span class="mono" style="font-size:0.75rem;opacity:0.85;">Physical Velocity</span>
+        </div>
+        <div class="chapter-body chapter-grid">
+          <div>
+            <p style="margin-top:0;">Never buy your way into grocery chains before you have digital pull. Use geo-targeted DTC + TikTok Shop zip-code velocity to walk into specialty buyers with undeniable proof of demand.</p>
+            <ul class="chapter-bullets">
+              <li><strong>Tier-1 Halo Coolers First:</strong> Erewhon, Sprouts, Whole Foods regional hubs, Equinox, Barry's, Life Time, and local HYROX/run-club gyms—single-can cold trial turns into 12-pack DTC subscriptions.</li>
+              <li><strong>Limited-Edition Savory Drops (Retention Spikes):</strong> Scarcity drops emailed first to YLD subscribers: <em>Ginger Turmeric Immunity</em>, <em>Spicy Jalapeño Lime Broth</em>, <em>Wild Mushroom Umami</em>, and <em>Electrolyte Miso</em>.</li>
+              <li><strong>Can-to-Club QR Code:</strong> Every retail can scans straight to a 15%-off Variety Case subscription funnel so offline discovery builds your owned email/SMS list.</li>
+            </ul>
+          </div>
+          <div class="chapter-callout">
+            <h4>Zero Slotting-Fee Trap</h4>
+            <p style="font-size:0.88rem;color:var(--ink-muted);margin:0;">Boutique gyms and specialty cafés generate instant brand prestige, profitable wholesale margin, and high-intent trial without burning cash on premature national supermarket slotting.</p>
+          </div>
+        </div>
+        <div class="chapter-footer">
+          <div class="rate-group">
+            <button class="rate-btn" data-ch="ch7" data-rate="love">✓ Love It</button>
+            <button class="rate-btn" data-ch="ch7" data-rate="tweak">✎ Tweak</button>
+            <button class="rate-btn" data-ch="ch7" data-rate="question">? Question</button>
+          </div>
+          <input class="note-input" data-ch="ch7" placeholder="Add meeting notes for Chapter 7...">
+        </div>
+      </article>
+
+      <article class="chapter-card">
+        <div class="chapter-top ch-c8">
+          <div>
+            <div class="chapter-num">Chapter 08 / Long-Term Horizon</div>
+            <h2>The 4-Stage Blueprint to Strategic Exit</h2>
+          </div>
+          <span class="mono" style="font-size:0.75rem;opacity:0.85;">Verified Beverage Comps</span>
+        </div>
+        <div class="chapter-body chapter-grid">
+          <div>
+            <p style="margin-top:0;">Strategic beverage acquirers (PepsiCo, Unilever, Nestlé, Keurig Dr Pepper) pay peak revenue multiples for <strong>category-defining functional cans</strong> with proven subscription retention and omnichannel pull.</p>
+            <ul class="chapter-bullets">
+              <li><strong>Stage 1 (Months 1–6):</strong> Nail DTC + Klaviyo LTV + TikTok Shop creator velocity on the core 3 flavors + Variety Case.</li>
+              <li><strong>Stage 2 (Months 6–12):</strong> Scale Paid Ads Studio + Amazon Brand Registry + 150–300 boutique gym &amp; specialty cooler doors.</li>
+              <li><strong>Stage 3 (Year 2):</strong> Regional Whole Foods / Sprouts / Erewhon velocity proof + seasonal savory drops + multi-pack retail formats.</li>
+              <li><strong>Stage 4 (Year 3+):</strong> National distribution + strategic acquisition readiness as the undisputed leader in RTD savory recovery.</li>
+            </ul>
+          </div>
+          <div class="chapter-callout">
+            <h4>Verified Category Comps</h4>
+            <ul style="margin:0;padding-left:16px;font-size:0.86rem;color:var(--ink-muted);display:grid;gap:6px;">
+              <li><strong>Poppi:</strong> Acquired by PepsiCo for <strong>$1.95B</strong> (2025)</li>
+              <li><strong>Olipop:</strong> Valued at <strong>$1.85B</strong> (2025)</li>
+              <li><strong>Liquid I.V.:</strong> Acquired by Unilever; scaled to $1B+ retail brand</li>
+              <li><strong>LMNT:</strong> $100M+ DTC &amp; creator hydration powerhouse</li>
+              <li><strong>Kettle &amp; Fire:</strong> Shelf-stable bone broth category pioneer</li>
+            </ul>
+          </div>
+        </div>
+        <div class="chapter-footer">
+          <div class="rate-group">
+            <button class="rate-btn" data-ch="ch8" data-rate="love">✓ Love It</button>
+            <button class="rate-btn" data-ch="ch8" data-rate="tweak">✎ Tweak</button>
+            <button class="rate-btn" data-ch="ch8" data-rate="question">? Question</button>
+          </div>
+          <input class="note-input" data-ch="ch8" placeholder="Add meeting notes for Chapter 8...">
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/yld-logo-light.png" alt="YLD Recovery Bone Broth" style="height:48px;margin-bottom:16px;">
+          <p style="max-width:360px;font-size:0.9rem;margin:0;">Ancient tradition for modern performance. The first-ever non-carbonated, savory ready-to-drink recovery bone broth fortified with 20g protein, 3g L-Leucine, and Chicory Inulin.</p>
+        </div>
+        <div>
+          <h4>Flagship Experience</h4>
+          <ul>
+            <li><a href="index.html">Interactive DTC Storefront</a></li>
+            <li><a href="walkthrough.html">8-Chapter Executive Walkthrough</a></li>
+            <li><a href="strategy.html">90-Day Omnichannel Growth Plan</a></li>
+            <li><a href="creative.html">Finished Creative Studio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Verified Lineup</h4>
+          <ul>
+            <li><a href="index.html#shop">Variety Case (12-Pack) — $72</a></li>
+            <li><a href="index.html#shop">Beef Bone Broth (12-Pack) — $72</a></li>
+            <li><a href="index.html#shop">Chicken Recovery (12-Pack) — $72</a></li>
+            <li><a href="index.html#shop">Tomato Basil Chicken (12-Pack) — $72</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Prepared exclusively for Scott &amp; the YLD Team · Flagship Concept Demo</span>
+        <span>All product macros verified directly from getyld.com</span>
+      </div>
+    </div>
+  </footer>
+  
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your Recovery Box">
+    <div class="cart-head">
+      <div>
+        <span class="eyebrow" style="color:#B73D25;">Your Recovery Box</span>
+        <h3 style="font-size:1.15rem;margin-top:4px;">YLD Direct</h3>
+      </div>
+      <button data-close-cart aria-label="Close Cart" style="font-size:1.5rem;color:#181713;">×</button>
+    </div>
+    <div class="cart-ship-bar">
+      <div id="shipMsg">Add $100.00 for Free Express Shipping</div>
+      <div class="ship-track"><div class="ship-fill" id="shipFill"></div></div>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-subtotal"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+      <button class="btn btn-primary" style="width:100%;" onclick="alert('Interactive DTC demo checkout preview — ready for Shopify Checkout & Recharge integration.')">Proceed to Checkout →</button>
+      <p style="font-family:var(--font-mono);font-size:0.68rem;color:#5A554A;text-align:center;margin:10px 0 0;">BPA-Free Cans · Shelf-Stable · Cancel or Pause Anytime</p>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
