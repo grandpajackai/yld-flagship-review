@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recovery Bone Broth — YLD Beverage Co.</title>
+  <meta name="description" content="20g complete protein, 3g L-Leucine, 3g Chicory Inulin prebiotic fiber, and real electrolytes in every 12 oz shelf-stable can.">
+  <link rel="icon" type="image/svg+xml" href="../assets/yld-icon-white.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announce-bar">FREE U.S. SHIPPING ON ORDERS $60+ &nbsp;·&nbsp; SUBSCRIBE &amp; SAVE 15%</div>
+  <header class="site-header" role="banner">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand-logo" aria-label="YLD Recovery Bone Broth Home">
+        <img src="../assets/yld-wordmark-dark.png" alt="YLD">
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="shop.html">Shop</a>
+        <a href="product.html?flavor=variety" class="active">Variety Pack</a>
+        <a href="science.html">The Science</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" data-open-cart aria-label="Open shopping cart">
+          <span class="cart-word">Cart</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+            <path d="M0 1H20M0 7H20M0 13H20" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <a href="shop.html">Shop All Flavors</a>
+    <a href="product.html?flavor=variety">The Variety Pack</a>
+    <a href="science.html">The Science</a>
+    <a href="index.html#faq">FAQ</a>
+  </nav>
+
+  <main id="pdpRoot">
+    <section class="pdp-shell">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="shop.html">Shop</a>
+          <span>/</span>
+          <span id="pdpCrumb">The Variety Case</span>
+        </nav>
+
+        <div class="pdp-grid">
+          <!-- Left: Gallery -->
+          <div class="pdp-gallery">
+            <div class="pdp-stage" id="pdpStage">
+              <img id="pdpStageImg" src="../assets/lifestyle-trio.png" alt="YLD Recovery Bone Broth">
+            </div>
+            <div class="pdp-thumbs" id="pdpThumbs"></div>
+          </div>
+
+          <!-- Right: High-Converting Buy Box -->
+          <div>
+            <div class="pdp-rating">
+              <span class="pdp-stars">★★★★★</span>
+              <span id="pdpReviewCount">4.9 ★ · 148 Verified Reviews</span>
+            </div>
+            <h1 class="pdp-title" id="pdpTitle">The Variety Case</h1>
+            <p class="pdp-desc" id="pdpDesc"></p>
+
+            <div class="pdp-quick-macros">
+              <div><strong id="mProtein">20g</strong><span>Protein</span></div>
+              <div><strong id="mLeucine">3g</strong><span>L-Leucine</span></div>
+              <div><strong id="mFiber">3g</strong><span>Prebiotic</span></div>
+              <div><strong id="mCalories">90–100</strong><span>Calories</span></div>
+            </div>
+
+            <!-- Flavor Selector -->
+            <div class="selector-group">
+              <div class="buy-label"><span>1. Select Flavor</span><span>12 oz Cans</span></div>
+              <div class="flavor-options">
+                <button type="button" class="flavor-opt is-active" data-flavor-opt="variety">
+                  <span class="swatch swatch--trio"></span>
+                  <span>Variety Pack</span>
+                </button>
+                <button type="button" class="flavor-opt" data-flavor-opt="beef">
+                  <span class="swatch swatch--ochre"></span>
+                  <span>Savory Beef</span>
+                </button>
+                <button type="button" class="flavor-opt" data-flavor-opt="chicken">
+                  <span class="swatch swatch--olive"></span>
+                  <span>Roasted Chicken</span>
+                </button>
+                <button type="button" class="flavor-opt" data-flavor-opt="tomato-basil">
+                  <span class="swatch swatch--terracotta"></span>
+                  <span>Tomato Basil</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Pack Size Selector -->
+            <div class="selector-group">
+              <div class="buy-label"><span>2. Select Pack Size</span><span>Free Shipping $60+</span></div>
+              <div class="pack-options">
+                <button type="button" class="pack-opt" data-pack-opt="6">
+                  <strong>6-Pack</strong>
+                  <span>Trial Box</span>
+                </button>
+                <button type="button" class="pack-opt is-active" data-pack-opt="12">
+                  <strong>12-Pack</strong>
+                  <span>Most Popular</span>
+                </button>
+                <button type="button" class="pack-opt" data-pack-opt="24">
+                  <strong>24-Pack</strong>
+                  <span>Best Value</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Purchase Frequency -->
+            <div class="selector-group">
+              <div class="buy-label"><span>3. Purchase Frequency</span><span>Cancel Anytime</span></div>
+              <div class="freq-box">
+                <div class="freq-option is-active" data-freq="sub" role="button" tabindex="0">
+                  <div class="freq-head">
+                    <div class="freq-left">
+                      <span class="radio-dot"></span>
+                      <span>Subscribe &amp; Save 15%</span>
+                    </div>
+                    <div class="freq-price">
+                      <span class="freq-compare" id="subCompare">$72.00</span>
+                      <span id="subPrice">$61.20</span>
+                    </div>
+                  </div>
+                  <div class="freq-details">
+                    <select class="cadence-select" id="cadenceSelect" aria-label="Delivery cadence">
+                      <option value="Every 30 Days">Deliver Every 30 Days (Most Popular)</option>
+                      <option value="Every 2 Weeks">Deliver Every 2 Weeks</option>
+                      <option value="Every 45 Days">Deliver Every 45 Days</option>
+                    </select>
+                    <ul class="perk-list">
+                      <li>Free U.S. shipping on 12-packs &amp; 24-packs</li>
+                      <li>Swap flavors, skip, or cancel anytime in 1 click</li>
+                      <li>Priority access to seasonal limited batches</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="freq-option" data-freq="once" role="button" tabindex="0">
+                  <div class="freq-head">
+                    <div class="freq-left">
+                      <span class="radio-dot"></span>
+                      <span>One-Time Purchase</span>
+                    </div>
+                    <div class="freq-price" id="oncePrice">$72.00</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn--primary btn--full" id="pdpAtcBtn">Add to Cart — $61.20</button>
+            <div class="pdp-atc-note" id="pdpPerCanNote">$5.10 per 12 oz can · Ships Free</div>
+
+            <!-- Buy Box Accordions -->
+            <div class="pdp-accordions">
+              <div class="pdp-acc-item is-open">
+                <button type="button" class="pdp-acc-btn">
+                  <span>Nutrition Facts &amp; Macros</span>
+                  <span>+</span>
+                </button>
+                <div class="pdp-acc-body">
+                  <div class="nutrition-grid" id="pdpNutritionGrid"></div>
+                </div>
+              </div>
+
+              <div class="pdp-acc-item">
+                <button type="button" class="pdp-acc-btn">
+                  <span>Full Ingredients</span>
+                  <span>+</span>
+                </button>
+                <div class="pdp-acc-body">
+                  <p id="pdpIngredientsBody"></p>
+                </div>
+              </div>
+
+              <div class="pdp-acc-item">
+                <button type="button" class="pdp-acc-btn">
+                  <span>How to Enjoy (Cold or Warm)</span>
+                  <span>+</span>
+                </button>
+                <div class="pdp-acc-body">
+                  <p><strong>Ice-Cold:</strong> Chill for 2+ hours, crack the tab, and drink straight from the can after training or between meals.<br><strong>Warm:</strong> Pour into a ceramic mug and heat for 90 seconds (never microwave the can).</p>
+                </div>
+              </div>
+
+              <div class="pdp-acc-item">
+                <button type="button" class="pdp-acc-btn">
+                  <span>Shipping &amp; 30-Day Guarantee</span>
+                  <span>+</span>
+                </button>
+                <div class="pdp-acc-body">
+                  <p>Shelf-stable BPA-free cans ship within 1–2 business days via ground U.S. shipping (free at $60+). Not loving your first box? Contact support@getyld.com within 30 days and we will make it right.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why 3g L-Leucine Changes Everything -->
+    <section class="section section--dark">
+      <div class="wrap science-split">
+        <div>
+          <span class="kicker kicker--light">The Formulation Difference</span>
+          <h2 class="section-title" style="margin-bottom:20px;">Why 3g L-Leucine changes everything.</h2>
+          <p style="color:rgba(247,243,235,0.78);font-size:1rem;line-height:1.68;margin-bottom:24px;">Ordinary bone broth is rich in glycine and proline for joints and gut lining, but naturally missing the leucine threshold (~2.5–3g) required to activate mTOR and trigger muscle protein synthesis. YLD fortifies slow-simmered real broth with 3g of bioavailable L-Leucine so every can works as hard as you do.</p>
+          <a href="science.html" class="btn btn--light btn--sm">Explore The Full Science →</a>
+        </div>
+        <div class="ritual-photo" style="margin:0;aspect-ratio:16/10;">
+          <img src="../assets/yld-savory-pour.jpg" alt="YLD slow-simmered savory bone broth">
+        </div>
+      </div>
+    </section>
+
+    <!-- Pair It With Cross-Sell -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Pair It With</span>
+            <h2 class="section-title">Round out your pantry.</h2>
+          </div>
+          <a href="shop.html" class="btn btn--outline btn--sm">Shop All →</a>
+        </div>
+
+        <div class="product-grid product-grid--3">
+          <article class="product-card">
+            <a href="product.html?flavor=beef" class="product-media product-media--beef">
+              <img src="../assets/beef-can.png" alt="Savory Beef Bone Broth">
+            </a>
+            <div class="product-body">
+              <h3 class="product-name"><a href="product.html?flavor=beef">Savory Beef (12-Pack)</a></h3>
+              <p class="product-note">Sea salt, cracked black pepper, and apple cider vinegar · 100 Cal.</p>
+              <div class="product-price-row">
+                <span class="price-main">$72.00</span>
+                <span class="price-sub">$61.20 Sub</span>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm btn--full" data-quick-add="beef" data-pack="12" data-sub="true">Quick Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="product.html?flavor=chicken" class="product-media product-media--chicken">
+              <img src="../assets/chicken-can.png" alt="Roasted Chicken Bone Broth">
+            </a>
+            <div class="product-body">
+              <h3 class="product-name"><a href="product.html?flavor=chicken">Roasted Chicken (12-Pack)</a></h3>
+              <p class="product-note">Crisp chicken broth with fennel notes and bright acidity · 90 Cal.</p>
+              <div class="product-price-row">
+                <span class="price-main">$72.00</span>
+                <span class="price-sub">$61.20 Sub</span>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm btn--full" data-quick-add="chicken" data-pack="12" data-sub="true">Quick Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="product.html?flavor=tomato-basil" class="product-media product-media--tomato">
+              <img src="../assets/tomato-can.png" alt="Heirloom Tomato Basil Bone Broth">
+            </a>
+            <div class="product-body">
+              <h3 class="product-name"><a href="product.html?flavor=tomato-basil">Heirloom Tomato Basil (12-Pack)</a></h3>
+              <p class="product-note">Slow-simmered chicken broth with ripe tomato and sweet basil · 100 Cal.</p>
+              <div class="product-price-row">
+                <span class="price-main">$72.00</span>
+                <span class="price-sub">$61.20 Sub</span>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm btn--full" data-quick-add="tomato-basil" data-pack="12" data-sub="true">Quick Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo" aria-label="YLD Home">
+            <img src="../assets/yld-wordmark-light.png" alt="YLD">
+          </a>
+          <p class="footer-tagline">Slow-simmered savory recovery bone broth fortified with 20g protein, 3g L-Leucine, and 3g prebiotic fiber. Crack ice-cold or sip warm.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="product.html?flavor=variety">The Variety Case</a></li>
+            <li><a href="product.html?flavor=beef">Savory Beef</a></li>
+            <li><a href="product.html?flavor=chicken">Roasted Chicken</a></li>
+            <li><a href="product.html?flavor=tomato-basil">Heirloom Tomato Basil</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <ul>
+            <li><a href="science.html">The Science</a></li>
+            <li><a href="science.html#leucine">Why 3g L-Leucine</a></li>
+            <li><a href="science.html#electrolytes">Bioavailable Electrolytes</a></li>
+            <li><a href="index.html#faq">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="mailto:support@getyld.com">support@getyld.com</a></li>
+            <li><a href="shop.html#subscribe">Manage Subscription</a></li>
+            <li><a href="index.html#faq">Shipping &amp; Returns</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 YLD Beverage Co. All rights reserved.</span>
+        <span>Non-Carbonated · Shelf-Stable BPA-Free Cans · Made in the U.S.A.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Out Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-head">
+      <h3>Your Box (<span data-cart-count>0</span>)</h3>
+      <button type="button" class="drawer-close" data-close-cart aria-label="Close cart">×</button>
+    </div>
+    <div class="ship-meter">
+      <div class="ship-text" id="shipText">Add $60.00 for Free U.S. Shipping</div>
+      <div class="ship-track"><div class="ship-fill" id="shipFill"></div></div>
+    </div>
+    <div class="drawer-items" id="cartItems"></div>
+    <div class="cart-upsell" id="cartUpsell" style="display:none;">
+      <img src="../assets/tomato-can.png" alt="Heirloom Tomato Basil 6-Pack">
+      <div>
+        <div style="font-weight:700;font-size:0.84rem;">Try Tomato Basil (6-Pack)</div>
+        <div style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-secondary);">$33.15 · Sub &amp; Save 15%</div>
+      </div>
+      <button type="button" class="btn btn--outline btn--sm" data-quick-add="tomato-basil" data-pack="6" data-sub="true">+ Add</button>
+    </div>
+    <div class="drawer-foot">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <button type="button" class="btn btn--primary btn--full" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Checkout Confirmation Modal -->
+  <div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="checkout-box">
+      <span class="kicker">Order Confirmed</span>
+      <h3 id="checkoutTitle">Your recovery box is queued.</h3>
+      <p>Thank you for choosing savory recovery. We have sent your order receipt and tracking details to your inbox.</p>
+      <div class="checkout-summary" id="checkoutSummary"></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button type="button" class="btn btn--primary btn--full" id="finishOrderBtn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
