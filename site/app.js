@@ -42,7 +42,7 @@
         { src: "../assets/lifestyle-trio.png", alt: "YLD Variety Case — Beef, Chicken, and Tomato Basil cans", cover: true },
         { src: "../assets/3cans-sky.png", alt: "Three YLD Recovery Bone Broth cans", cover: true },
         { src: "../assets/yld-ritual-kit.jpg", alt: "YLD Recovery ritual kit", cover: true },
-        { src: "../assets/raw/beef-nutrition.png", alt: "YLD Nutrition Facts label", cover: false }
+        { src: "assets/beef-nutrition.png", alt: "YLD Nutrition Facts label", cover: false }
       ],
       reviews: 148
     },
@@ -69,7 +69,7 @@
       ingredients: "Filtered Water, Beef Bone Broth, Collagen Peptides, L-Leucine, Chicory Root Inulin, Sea Salt, Apple Cider Vinegar, Potassium Citrate, Cracked Black Pepper, Magnesium Citrate, Natural Savory Flavors.",
       images: [
         { src: "../assets/beef-can.png", alt: "YLD Savory Beef Bone Broth 12 oz can", cover: true },
-        { src: "../assets/raw/beef-nutrition.png", alt: "Beef Recovery Bone Broth Nutrition Facts", cover: false },
+        { src: "assets/beef-nutrition.png", alt: "Beef Recovery Bone Broth Nutrition Facts", cover: false },
         { src: "../assets/yld-athlete-hyrox.jpg", alt: "Post-workout savory recovery", cover: true },
         { src: "../assets/yld-savory-pour.jpg", alt: "Slow-simmered bone broth pour", cover: true }
       ],
@@ -98,7 +98,7 @@
       ingredients: "Filtered Water, Chicken Bone Broth, Collagen Peptides, L-Leucine, Chicory Root Inulin, Sea Salt, Apple Cider Vinegar, Potassium Citrate, Fennel Seed Extract, Magnesium Citrate, Culinary Herbs.",
       images: [
         { src: "../assets/chicken-can.png", alt: "YLD Roasted Chicken Bone Broth 12 oz can", cover: true },
-        { src: "../assets/raw/chicken-nutrition.png", alt: "Chicken Recovery Bone Broth Nutrition Facts", cover: false },
+        { src: "assets/chicken-nutrition.png", alt: "Chicken Recovery Bone Broth Nutrition Facts", cover: false },
         { src: "../assets/yld-fasting-ritual.jpg", alt: "Breaking a fast with YLD Chicken Bone Broth", cover: true },
         { src: "../assets/yld-mom-kitchen.jpg", alt: "Daily kitchen savory ritual", cover: true }
       ],
@@ -127,7 +127,7 @@
       ingredients: "Filtered Water, Chicken Bone Broth, Collagen Peptides, Tomato Paste, L-Leucine, Chicory Root Inulin, Sea Salt, Potassium Citrate, Sweet Basil, Apple Cider Vinegar, Magnesium Citrate, Garlic & Black Pepper.",
       images: [
         { src: "../assets/tomato-can.png", alt: "YLD Heirloom Tomato Basil Bone Broth 12 oz can", cover: true },
-        { src: "../assets/raw/tomato-nutrition.png", alt: "Tomato Basil Bone Broth Nutrition Facts", cover: false },
+        { src: "assets/tomato-nutrition.png", alt: "Tomato Basil Bone Broth Nutrition Facts", cover: false },
         { src: "../assets/yld-mom-kitchen.jpg", alt: "Afternoon savory reset", cover: true },
         { src: "../assets/yld-savory-pour.jpg", alt: "Warm mug pour", cover: true }
       ],
