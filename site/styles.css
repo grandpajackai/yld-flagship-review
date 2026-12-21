@@ -759,8 +759,26 @@ p {
 /* ==========================================================================
    Comparison Table (Editorial Hairline Ledger)
    ========================================================================== */
+.compare-scroll-hint {
+  display: none;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 780px) {
+  .compare-scroll-hint {
+    display: block;
+  }
+}
+
 .compare-wrap {
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   border: 1px solid var(--line);
   background: var(--paper-white);
 }
